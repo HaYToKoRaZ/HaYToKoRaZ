@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="130" viewBox="0 0 250 130" font-family="'Cascadia Code','Consolas','JetBrains Mono',Menlo,monospace">
+<style>
+  .led01 { animation: pulse01 2.4s ease-in-out infinite; }
+  @keyframes pulse01 { 0%,100% {opacity:1;} 50% {opacity:.25;} }
+</style>
+<rect width="250" height="130" rx="10" fill="#101A22" stroke="#1E2A33"/>
+<path d="M7 15 v-8 h8" stroke="#3AD07A" stroke-width="1.8" fill="none" opacity=".75"/>
+<path d="M243 15 v-8 h-8" stroke="#3AD07A" stroke-width="1.8" fill="none" opacity=".75"/>
+<path d="M7 115 v8 h8" stroke="#3AD07A" stroke-width="1.8" fill="none" opacity=".75"/>
+<path d="M243 115 v8 h-8" stroke="#3AD07A" stroke-width="1.8" fill="none" opacity=".75"/>
+<g transform="translate(22,24)">
+      <rect x="3" y="0.5" width="10" height="15" rx="2" fill="none" stroke="#3AD07A" stroke-width="1.6"/>
+      <circle cx="8" cy="13" r=".9" fill="#3AD07A"/>
+    </g>
+<text x="46" y="35" font-size="13" font-weight="bold" fill="#D7E3E8">Freezer HaYTooL</text>
+<text x="232" y="35" font-size="8.5" fill="#5A7280" text-anchor="end">#01</text>
+<text x="20" y="63" font-size="9.5" fill="#8FA6B3">Android app freezer (Root/Shizuku)</text>
+<g>
+      <rect x="20" y="92" width="51" height="17" rx="4" fill="#3AD07A" fill-opacity=".10" stroke="#3AD07A" stroke-opacity=".38"/>
+      <text x="46" y="103.5" font-size="8.5" fill="#3AD07A" text-anchor="middle" letter-spacing=".5">android</text>
+    </g><g>
+      <rect x="77.19999999999999" y="92" width="46" height="17" rx="4" fill="#3AD07A" fill-opacity=".10" stroke="#3AD07A" stroke-opacity=".38"/>
+      <text x="100" y="103.5" font-size="8.5" fill="#3AD07A" text-anchor="middle" letter-spacing=".5">kotlin</text>
+    </g>
+<circle class="led01" cx="207" cy="100" r="3.2" fill="#3AD07A"/>
+<text x="214" y="103.5" font-size="8.5" fill="#8FA6B3" letter-spacing="1">LIVE</text></svg>

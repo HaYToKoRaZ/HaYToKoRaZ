@@ -49,7 +49,7 @@ def banner():
 
     lines_data = [
         ("> whoami", "HaYTo - solo developer", TEXT, "0.6s"),
-        ("> ls products/", "7 extensions - 8 desktop apps", TEXT, "1.6s"),
+        ("> ls products/", "7 ext - 9 apps - 3 web/android", TEXT, "1.6s"),
         ("> status", "SHIPPING - ZERO TELEMETRY", TEAL, "2.6s"),
     ]
     lines = "".join(
@@ -108,7 +108,7 @@ def banner():
 
 <!-- status strip -->
 <path d="M32 306 h1136" stroke="{HAIR}"/>
-<text x="32" y="296" font-size="10" fill="{DIM}">15 PRODUCTS</text>
+<text x="32" y="296" font-size="10" fill="{DIM}">19 PRODUCTS</text>
 <text x="130" y="296" font-size="10" fill="{DIM}">100% OSS</text>
 <text x="216" y="296" font-size="10" fill="{DIM}">MIT LICENSED</text>
 <text x="1168" y="296" font-size="10" fill="{DIM}" text-anchor="end">ISTANBUL, TR</text>
@@ -143,6 +143,12 @@ def icon_web(acc):
     return f'''<g transform="translate(22,24)">
       <rect x="0" y="2" width="15" height="11" rx="1.6" fill="none" stroke="{acc}" stroke-width="1.6"/>
       <path d="M5 13 l-1.5 3.5 M10 13 l1.5 3.5 M4 16.5 h7" stroke="{acc}" stroke-width="1.6" fill="none"/>
+    </g>'''
+
+def icon_phone(acc):
+    return f'''<g transform="translate(22,24)">
+      <rect x="3" y="0.5" width="10" height="15" rx="2" fill="none" stroke="{acc}" stroke-width="1.6"/>
+      <circle cx="8" cy="13" r=".9" fill="{acc}"/>
     </g>'''
 
 def card(idx, name, tagline, accent, chips, icon):
@@ -201,6 +207,7 @@ APPS = [
     ("Weather", "Live conditions in the system tray", "#7CFC9A", ["windows", "mit"]),
     ("Wallpaper", "Silent rotating wallpaper engine", TEAL, ["windows", "mit"]),
     ("DiskHaY", "GPU-accelerated disk space visualizer", "#FF7847", ["win/linux", "mit"]),
+    ("BambuCam", "Native Bambu Lab camera viewer", "#3AD07A", ["rust", "windows"]),
 ]
 
 def generate_cards():
@@ -208,7 +215,9 @@ def generate_cards():
         write_svg(f"card-ext-{i:02d}.svg", card(i, name, tag, acc, chips, icon_ext(acc)), 250, 130)
     for i, (name, tag, acc, chips) in enumerate(APPS, 1):
         write_svg(f"card-app-{i:02d}.svg", card(i, name, tag, acc, chips, icon_app(acc)), 250, 130)
-    write_svg("card-web-portfolio.svg", card(9, "haytokoraz.github.io", "A working Windows 98 desktop", "#D7E3E8", ["vanilla", "no build"], icon_web(AMBER)), 250, 130)
+    write_svg("card-and-01.svg", card(1, "Freezer HaYTooL", "Android app freezer (Root/Shizuku)", "#3AD07A", ["android", "kotlin"], icon_phone("#3AD07A")), 250, 130)
+    write_svg("card-web-01.svg", card(2, "Filament HaYTooL", "TR 3D filament price comparator", "#FF5C8A", ["web", "3d print"], icon_web("#FF5C8A")), 250, 130)
+    write_svg("card-web-portfolio.svg", card(3, "haytokoraz.github.io", "A working Windows 98 desktop", "#D7E3E8", ["vanilla", "no build"], icon_web(AMBER)), 250, 130)
     write_svg("card-cta-catalog.svg", cta_card("FULL CATALOG", "every extension and app", ""), 250, 130)
 
 # ------------------------------------------------------------- titlebars ----
@@ -226,8 +235,8 @@ def titlebar(path, right, accent):
 def stack_strip():
     items = [
         ("C# / .NET", AMBER), ("Python", "#4FC3F7"), ("JavaScript", "#FF7847"),
-        ("HTML / CSS", "#FF5C8A"), ("Rust", "#9D7CFF"), ("Win32 API", TEAL),
-        ("CachyOS Linux", "#7CFC9A"),
+        ("HTML / CSS", "#FF5C8A"), ("Rust", "#9D7CFF"), ("Kotlin", "#B084FF"),
+        ("Win32 API", TEAL), ("CachyOS Linux", "#7CFC9A"),
     ]
     x = 12
     parts = []
@@ -275,7 +284,8 @@ if __name__ == "__main__":
     banner()
     generate_cards()
     write_svg("sect-extensions.svg", titlebar("~/products/extensions", "7 modules - chromium - edge", TEAL), 840, 42)
-    write_svg("sect-applications.svg", titlebar("~/products/applications", "8 modules - windows - linux", AMBER), 840, 42)
+    write_svg("sect-applications.svg", titlebar("~/products/applications", "9 modules - windows - linux", AMBER), 840, 42)
+    write_svg("sect-more.svg", titlebar("~/products/more", "3 modules - android - web", TEAL), 840, 42)
     write_svg("sect-telemetry.svg", titlebar("~/telemetry", "activity - stats - streak", TEAL), 840, 42)
     write_svg("sect-stack.svg", titlebar("~/stack", "daily drivers", AMBER), 840, 42)
     write_svg("stack.svg", stack_strip(), 840, 58)

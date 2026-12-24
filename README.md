@@ -88,8 +88,8 @@ Windows · CachyOS Linux · download the latest build from **Releases**
 </tr>
 <tr>
 <td><a href="https://haytokoraz.github.io/HaYTooL-Wallpaper/"><img src="assets/card-app-07.svg" width="250" alt="Wallpaper — silent rotating wallpaper engine"></a></td>
-<td><a href="https://github.com/HaYToKoRaZ/DiskHaY"><img src="assets/card-app-08.svg" width="250" alt="DiskHaY — GPU-accelerated disk space visualizer"></a></td>
-<td><a href="https://haytokoraz.github.io/"><img src="assets/card-web-portfolio.svg" width="250" alt="haytokoraz.github.io — a working Windows 98 desktop in the browser"></a></td>
+<td><a href="http://haytool.online/DiskHaY/"><img src="assets/card-app-08.svg" width="250" alt="DiskHaY — GPU-accelerated disk space visualizer"></a></td>
+<td><a href="https://haytokoraz.github.io/BambuCam-HaYTooL/"><img src="assets/card-app-09.svg" width="250" alt="BambuCam — native Bambu Lab camera viewer"></a></td>
 </tr>
 </table>
 </div>
@@ -108,7 +108,39 @@ Windows · CachyOS Linux · download the latest build from **Releases**
 | **FakeLord** | [Site](https://haytokoraz.github.io/FakeLord/) | [Download](https://github.com/HaYToKoRaZ/FakeLord/releases/latest) |
 | **Weather** | [Site](https://haytokoraz.github.io/HaYTooL-Weather/) | [Download](https://github.com/HaYToKoRaZ/HaYTooL-Weather/releases/latest) |
 | **Wallpaper** | [Site](https://haytokoraz.github.io/HaYTooL-Wallpaper/) | [Download](https://github.com/HaYToKoRaZ/HaYTooL-Wallpaper/releases/latest) |
-| **DiskHaY** | [Repo](https://github.com/HaYToKoRaZ/DiskHaY) | [Download](https://github.com/HaYToKoRaZ/DiskHaY/releases/latest) |
+| **DiskHaY** | [Site](http://haytool.online/DiskHaY/) | [Download](https://github.com/HaYToKoRaZ/DiskHaY/releases/latest) |
+| **BambuCam** | [Site](https://haytokoraz.github.io/BambuCam-HaYTooL/) | [Download](https://github.com/HaYToKoRaZ/BambuCam-HaYTooL/releases/latest) |
+
+</details>
+
+<div align="center">
+
+<img src="./assets/sect-more.svg" width="100%" alt="Android and web tools" />
+
+</div>
+
+Android · Web · standalone tools & portfolio
+
+<div align="center">
+<table>
+<tr>
+<td><a href="https://haytokoraz.github.io/freezer-haytool/"><img src="assets/card-and-01.svg" width="250" alt="Freezer HaYTooL — Android app freezer (Root & Shizuku)"></a></td>
+<td><a href="https://haytokoraz.github.io/Filament-HaYTooL/"><img src="assets/card-web-01.svg" width="250" alt="Filament HaYTooL — TR 3D filament price comparator"></a></td>
+<td><a href="https://haytokoraz.github.io/"><img src="assets/card-web-portfolio.svg" width="250" alt="haytokoraz.github.io — a working Windows 98 desktop in the browser"></a></td>
+</tr>
+</table>
+</div>
+
+<details>
+<summary><b>Downloads and links</b></summary>
+
+<br/>
+
+| Project | Site | Release / Source |
+|:--|:--|:--|
+| **Freezer HaYTooL** | [Site](https://haytokoraz.github.io/freezer-haytool/) | [Download](https://github.com/HaYToKoRaZ/freezer-haytool/releases/latest) |
+| **Filament HaYTooL** | [Site](https://haytokoraz.github.io/Filament-HaYTooL/) | [Repo](https://github.com/HaYToKoRaZ/Filament-HaYTooL) |
+| **haytokoraz.github.io** | [Site](https://haytokoraz.github.io/) | [Repo](https://github.com/HaYToKoRaZ/haytokoraz.github.io) |
 
 </details>
 
@@ -118,6 +150,8 @@ Windows · CachyOS Linux · download the latest build from **Releases**
 <br/>
 
 - **[haytokoraz.github.io](https://github.com/HaYToKoRaZ/haytokoraz.github.io)** — the Windows 98 desktop portfolio above. Vanilla HTML, CSS and JavaScript: no framework, no build step, no dependencies.
+- **[tunguska-the-visitation-turkce-yama](https://haytokoraz.github.io/tunguska-the-visitation-turkce-yama/)** — Tunguska: The Visitation – Complete Collectors' Edition v1.98-1 + 7 DLCs %100 Türkçe Yama.
+- **[Tempest-Rising-Turkce-Yama](https://github.com/HaYToKoRaZ/Tempest-Rising-Turkce-Yama)** — Tempest Rising v2.1.0.61180 Türkçe Yama.
 - **[caseopening](https://github.com/HaYToKoRaZ/caseopening)** — case-opening web app (PHP, early work).
 - **[disktree](https://github.com/HaYToKoRaZ/disktree)** — treemap for finding what fills your disk, for Omarchy (Rust + GPUI). *Fork.*
 - **[kernel_xiaomi_sm6150](https://github.com/HaYToKoRaZ/kernel_xiaomi_sm6150)** — Zelo Kernel source for the Redmi Note 10 Pro Max. *Fork.*
@@ -132,7 +166,7 @@ Windows · CachyOS Linux · download the latest build from **Releases**
 
 [![Followers](https://img.shields.io/github/followers/HaYToKoRaZ?style=for-the-badge&label=FOLLOWERS&labelColor=0B1218&color=0E7C7B)](https://github.com/HaYToKoRaZ?tab=followers)
 [![Stars](https://img.shields.io/github/stars/HaYToKoRaZ?style=for-the-badge&label=STARS&labelColor=0B1218&color=FFB000)](https://github.com/HaYToKoRaZ?tab=repositories)
-[![Repos](https://img.shields.io/badge/REPOS-43-0B1218?style=for-the-badge&labelColor=0B1218&color=2FE0C8)](https://github.com/HaYToKoRaZ?tab=repositories)
+[![Repos](https://img.shields.io/badge/REPOS-48-0B1218?style=for-the-badge&labelColor=0B1218&color=2FE0C8)](https://github.com/HaYToKoRaZ?tab=repositories)
 [![Chrome](https://img.shields.io/badge/CHROME_EXTENSIONS-7-0B1218?style=for-the-badge&labelColor=0B1218&color=4285F4)](https://haytokoraz.github.io/extensions.html)
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HaYToKoRaZ&theme=github_dark" alt="Contribution summary" />
@@ -153,7 +187,7 @@ Windows · CachyOS Linux · download the latest build from **Releases**
 
 <img src="./assets/sect-stack.svg" width="100%" alt="Stack" />
 
-<img src="./assets/stack.svg" width="100%" alt="C# / .NET, Python, JavaScript, HTML / CSS, Rust, Win32 API, CachyOS Linux" />
+<img src="./assets/stack.svg" width="100%" alt="C# / .NET, Python, JavaScript, HTML / CSS, Rust, Kotlin, Win32 API, CachyOS Linux" />
 
 <br/>
 <br/>
